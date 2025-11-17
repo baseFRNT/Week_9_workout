@@ -13,7 +13,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
 
 # 포트 노출
-EXPOSE 80
+EXPOSE 5000
 
 # Gunicorn으로 앱 실행
 CMD ["gunicorn", "-w", "4", "-b", "0.0.0.0:5000", "app:app"]

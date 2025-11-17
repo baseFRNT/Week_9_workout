@@ -6,7 +6,7 @@ services:
       context: .
     container_name: p2s2_flask_app
     ports:
-      - "80:80"
+      - "80:5000"
     environment:
       - FLASK_APP=app.py
       - FLASK_ENV=production
@@ -15,7 +15,7 @@ services:
     networks:
       - p2s2_network
     healthcheck:
-      test: ["CMD", "curl", "-f", "http://localhost:8000/"]
+      test: ["CMD", "curl", "-f", "http://localhost:5000/"]
       interval: 10s
       timeout: 10s
       retries: 3

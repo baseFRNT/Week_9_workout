@@ -65,3 +65,6 @@ def api_environment():
 @app.route('/api/team')
 def api_team():
     return jsonify(load_json("team"))
+
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=5000)
